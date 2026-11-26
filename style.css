@@ -380,3 +380,133 @@ footer {
     transition-duration: 0.01ms !important;
   }
 }
+
+
+/* Featured project */
+.featured-project {
+  grid-column: 1 / -1;
+}
+
+.deployment-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 18px;
+  padding: 7px 12px;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  color: var(--accent);
+  font-size: 0.82rem;
+  font-weight: 600;
+}
+
+.deployment-status .status-dot {
+  margin: 0;
+  flex-shrink: 0;
+}
+
+.status-note {
+  margin-top: 9px;
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+/* Architecture diagram */
+.architecture {
+  margin: 30px 0;
+  padding: 24px;
+  background: #0b1220;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+.architecture h4 {
+  font-size: 1.1rem;
+}
+
+.architecture-intro {
+  margin-top: 5px;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.architecture-flow {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 24px;
+}
+
+.architecture-node {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: min(100%, 440px);
+  padding: 16px;
+  text-align: center;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 9px;
+}
+
+.architecture-node strong {
+  margin-top: 5px;
+  font-size: 0.95rem;
+}
+
+.architecture-node small {
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
+.architecture-icon {
+  font-size: 1.5rem;
+}
+
+.architecture-arrow {
+  padding: 8px;
+  color: var(--accent);
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+.architecture-aws {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 540px;
+  padding: 20px 14px;
+  border: 1px dashed #3b526d;
+  border-radius: 12px;
+  background: rgba(16, 24, 39, 0.45);
+}
+
+.architecture-aws > .architecture-node {
+  width: 100%;
+}
+
+.monitoring-node {
+  border-color: #28665e;
+}
+
+.architecture-footnote {
+  margin-top: 18px;
+  color: var(--muted);
+  font-size: 0.76rem;
+  text-align: center;
+}
+
+@media (max-width: 480px) {
+  .architecture {
+    padding: 16px 10px;
+  }
+
+  .architecture-aws {
+    padding: 14px 9px;
+  }
+
+  .architecture-node {
+    padding: 13px 9px;
+  }
+}
